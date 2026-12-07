@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:layout_gravity="center" android:id="@id/text1" android:layout_width="fill_parent" android:layout_height="wrap_content" style="@style/CheckLabel" />
+    <LinearLayout android:layout_gravity="end|center" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <ImageView android:id="@id/action_settings" android:background="?selectableItemBackgroundBorderless" android:padding="8.0dip" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_baseline_tune_24" android:contentDescription="@string/title_settings" />
+        <ImageView android:layout_gravity="center_vertical" android:id="@id/pinicon" android:visibility="gone" android:layout_width="50.0dip" android:layout_height="24.0dip" android:src="@drawable/pin_ic" />
+    </LinearLayout>
+</FrameLayout>

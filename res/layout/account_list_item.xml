@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/item_root" android:focusable="true" android:clickable="true" android:clipChildren="false" android:clipToPadding="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="10.0dip" android:defaultFocusHighlightEnabled="false"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:layout_gravity="center_horizontal" android:duplicateParentState="true" android:clipToPadding="false" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <androidx.cardview.widget.CardView android:layout_gravity="center" android:id="@id/card_view" android:duplicateParentState="true" android:layout_width="100.0dip" android:layout_height="100.0dip" android:foreground="@drawable/rounded_outline" android:backgroundTint="?primaryGrayBackground" app:cardCornerRadius="100.0dip" app:cardElevation="0.0dip">
+            <ImageView android:id="@id/account_image" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="centerCrop" />
+        </androidx.cardview.widget.CardView>
+        <ImageView android:layout_gravity="end|center|top" android:id="@id/lock_icon" android:background="@drawable/lock_icon_bg" android:padding="5.0dip" android:visibility="gone" android:layout_width="26.0dip" android:layout_height="26.0dip" android:src="@drawable/video_locked" app:tint="@color/white" />
+    </FrameLayout>
+    <TextView android:textSize="15.0sp" android:textColor="?textColor" android:ellipsize="end" android:gravity="center" android:id="@id/account_name" android:layout_width="100.0dip" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:maxLines="2" />
+</LinearLayout>

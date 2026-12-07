@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="downloads_active">
+        <item quantity="other">%d הורדות פעילות</item>
+        <item quantity="one">%d הורדה פעילה</item>
+        <item quantity="two">%d הורדות פעילות</item>
+    </plurals>
+    <plurals name="downloads_queued">
+        <item quantity="other">%d הורדות בתור</item>
+        <item quantity="one">%d הורדה בתור</item>
+        <item quantity="two">%d הורדות בתור</item>
+    </plurals>
+    <plurals name="exo_controls_fastforward_by_amount_description">
+        <item quantity="other">הרצה %d שניות קדימה</item>
+        <item quantity="one">הרצה %d שניות קדימה</item>
+        <item quantity="two">הרצה %d שניות קדימה</item>
+    </plurals>
+    <plurals name="exo_controls_rewind_by_amount_description">
+        <item quantity="other">הרצה %d שניות אחורה</item>
+        <item quantity="one">הרצה %d שניות אחורה</item>
+        <item quantity="two">הרצה %d שניות אחורה</item>
+    </plurals>
+    <plurals name="links_hidden">
+        <item quantity="other">%d קישורים מוסתרים</item>
+        <item quantity="one">%d קישור מוסתר</item>
+        <item quantity="two">%d קישורים מוסתרים</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">%d התראות חדשות</item>
+        <item quantity="one">%d התראות חדשות</item>
+        <item quantity="two">%d התראות חדשות</item>
+    </plurals>
+</resources>

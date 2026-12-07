@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="downloads_active">
+        <item quantity="other">%d téléchargements actifs</item>
+        <item quantity="one">%d téléchargement actif</item>
+        <item quantity="many">%d téléchargements actifs</item>
+    </plurals>
+    <plurals name="downloads_queued">
+        <item quantity="other">%d téléchargements en attente</item>
+        <item quantity="one">%d téléchargement en attente</item>
+        <item quantity="many">%d téléchargements en attente</item>
+    </plurals>
+    <plurals name="exo_controls_fastforward_by_amount_description">
+        <item quantity="other">Avancer de %d secondes</item>
+        <item quantity="one">Avancer de %d seconde</item>
+    </plurals>
+    <plurals name="exo_controls_rewind_by_amount_description">
+        <item quantity="other">Revenir en arrière de %d secondes</item>
+        <item quantity="one">Revenir en arrière de %d seconde</item>
+    </plurals>
+    <plurals name="links_hidden">
+        <item quantity="other">%d liens cachés</item>
+        <item quantity="one">%d lien caché</item>
+        <item quantity="many">%d liens cachés</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">%d nouvelles notifications</item>
+        <item quantity="one">%d nouvelle notification</item>
+    </plurals>
+</resources>

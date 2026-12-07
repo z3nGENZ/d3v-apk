@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/setup_root" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <ImageView android:id="@id/app_icon_image" android:layout_width="50.0dip" android:layout_height="50.0dip" />
+        <TextView android:textSize="18.0sp" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="20.0dip" android:text="@string/app_language" />
+    </LinearLayout>
+    <ListView android:id="@id/listview1" android:paddingTop="10.0dip" android:nextFocusLeft="@id/skip_btt" android:nextFocusRight="@id/next_btt" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginBottom="60.0dip" android:requiresFadingEdge="vertical" android:layout_rowWeight="1.0" />
+    <LinearLayout android:gravity="end|bottom|center" android:layout_gravity="bottom" android:orientation="horizontal" android:id="@id/apply_btt_holder" android:layout_width="fill_parent" android:layout_height="60.0dip" android:layout_marginTop="-60.0dip">
+        <com.google.android.material.button.MaterialButton android:layout_gravity="end|center" android:id="@id/next_btt" android:layout_width="wrap_content" android:text="@string/next" style="@style/WhiteButton" />
+        <com.google.android.material.button.MaterialButton android:layout_gravity="end|center" android:id="@id/skip_btt" android:layout_width="wrap_content" android:text="@string/skip_setup" style="@style/BlackButton">
+            <requestFocus />
+        </com.google.android.material.button.MaterialButton>
+    </LinearLayout>
+</LinearLayout>

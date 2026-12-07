@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout android:orientation="vertical" android:id="@id/download_child_root" android:background="?primaryGrayBackground" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.appbar.AppBarLayout android:background="?primaryGrayBackground" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="horizontal" android:id="@id/download_delete_appbar" android:background="?primaryGrayBackground" android:padding="8.0dip" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <ImageButton android:layout_gravity="center_vertical" android:id="@id/btnCancel" android:background="?selectableItemBackground" android:padding="8.0dip" android:nextFocusLeft="@id/navigation_downloads" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_baseline_close_24" android:contentDescription="@string/cancel" app:tint="?white" />
+            <Button android:textColor="?white" android:layout_gravity="center_vertical" android:id="@id/btnDelete" android:background="?selectableItemBackground" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/delete" />
+            <TextView android:textColor="?white" android:layout_gravity="center_vertical" android:id="@id/selectItemsText" android:background="?selectableItemBackground" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/downloads_delete_select" />
+            <View android:layout_width="0.0dip" android:layout_height="0.0dip" android:layout_weight="1.0" />
+            <Button android:textColor="?white" android:id="@id/btnToggleAll" android:background="?selectableItemBackground" android:nextFocusDown="@id/download_child_list" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/select_all" android:layout_marginEnd="8.0dip" />
+        </LinearLayout>
+        <com.google.android.material.appbar.MaterialToolbar android:id="@id/download_child_toolbar" android:background="?primaryGrayBackground" android:paddingTop="@dimen/navbar_height" android:layout_width="fill_parent" android:layout_height="wrap_content" app:layout_scrollFlags="scroll|enterAlways" app:navigationIconTint="?iconColor" app:titleTextColor="?textColor" />
+    </com.google.android.material.appbar.AppBarLayout>
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/download_child_list" android:background="?primaryBlackBackground" android:padding="10.0dip" android:nextFocusLeft="@id/navigation_downloads" android:nextFocusUp="@id/download_child_toolbar" android:layout_width="fill_parent" android:layout_height="fill_parent" app:layout_behavior="@string/appbar_scrolling_view_behavior" />
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

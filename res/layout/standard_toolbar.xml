@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.appbar.AppBarLayout android:background="@android:color/transparent" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.appbar.MaterialToolbar android:id="@id/settings_toolbar" android:background="?primaryGrayBackground" android:paddingTop="@dimen/navbar_height" android:descendantFocusability="afterDescendants" android:layout_width="fill_parent" android:layout_height="wrap_content" app:layout_scrollFlags="scroll|enterAlways" app:navigationIconTint="?iconColor" app:titleTextColor="?textColor" />
+</com.google.android.material.appbar.AppBarLayout>

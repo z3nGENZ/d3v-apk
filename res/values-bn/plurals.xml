@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="downloads_active">
+        <item quantity="other">%dটি সক্রিয় ডাউনলোড</item>
+        <item quantity="one">%dটি সক্রিয় ডাউনলোড</item>
+    </plurals>
+    <plurals name="downloads_queued">
+        <item quantity="other">%dটি ডাউনলোড কিউতে আছে</item>
+        <item quantity="one">%dটি ডাউনলোড কিউতে আছে</item>
+    </plurals>
+    <plurals name="exo_controls_fastforward_by_amount_description">
+        <item quantity="other">%d সেকেন্ড ফাস্ট ফরওয়ার্ড করুন</item>
+        <item quantity="one">%d সেকেন্ড ফাস্ট ফরওয়ার্ড করুন</item>
+    </plurals>
+    <plurals name="exo_controls_rewind_by_amount_description">
+        <item quantity="other">%d সেকেন্ড রিওয়াইন্ড করুন</item>
+        <item quantity="one">%d সেকেন্ড রিওয়াইন্ড করুন</item>
+    </plurals>
+    <plurals name="links_hidden">
+        <item quantity="other">%dটি লুকানো লিঙ্ক</item>
+        <item quantity="one">%dটি লুকানো লিঙ্ক</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">%dটি নতুন বিজ্ঞপ্তি</item>
+        <item quantity="one">%dটি নতুন বিজ্ঞপ্তি</item>
+    </plurals>
+</resources>

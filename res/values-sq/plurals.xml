@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="downloads_active">
+        <item quantity="other">%d shkarkime aktive</item>
+        <item quantity="one">%d shkarkim aktiv</item>
+    </plurals>
+    <plurals name="downloads_queued">
+        <item quantity="other">%d shkarkime në radhë</item>
+        <item quantity="one">%d shkarkim në radhë</item>
+    </plurals>
+    <plurals name="exo_controls_fastforward_by_amount_description">
+        <item quantity="other">Shpejt përpara %d sekonda</item>
+        <item quantity="one">Shpejt përpara %d sekondë</item>
+    </plurals>
+    <plurals name="exo_controls_rewind_by_amount_description">
+        <item quantity="other">Shko prapa %d sekonda</item>
+        <item quantity="one">Shko prapa %d sekondë</item>
+    </plurals>
+    <plurals name="links_hidden">
+        <item quantity="other">%d linqe të fshehura</item>
+        <item quantity="one">%d link i fshehur</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">%d njoftime të reja</item>
+        <item quantity="one">%d njoftim i ri</item>
+    </plurals>
+</resources>

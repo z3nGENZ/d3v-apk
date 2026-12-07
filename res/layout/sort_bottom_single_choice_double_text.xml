@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:paddingTop="10.0dip" android:paddingBottom="10.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="?android:listPreferredItemHeightSmall" android:paddingVertical="10.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:layout_gravity="center" android:id="@id/drawable_start" android:paddingLeft="10.0dip" android:paddingRight="10.0dip" android:layout_width="wrap_content" android:layout_height="fill_parent" android:src="@drawable/ic_baseline_check_24_listview" android:paddingHorizontal="10.0dip" />
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_weight="1.0">
+        <TextView android:id="@id/main_text" android:foreground="@null" android:minHeight="@null" app:drawableStartCompat="@null" style="@style/CheckLabel" />
+        <TextView android:textSize="12.0sp" android:id="@id/secondary_text" android:padding="0.0dip" android:foreground="@null" android:minHeight="@null" app:drawableStartCompat="@null" style="@style/CheckLabel" />
+    </LinearLayout>
+    <ImageView android:layout_gravity="center" android:id="@id/drawable_end" android:paddingLeft="10.0dip" android:paddingRight="10.0dip" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_weight="0.0" android:paddingHorizontal="10.0dip" />
+</LinearLayout>

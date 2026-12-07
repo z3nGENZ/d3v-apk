@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="?primaryGrayBackground" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.lagradost.cloudstream3.utils.PercentageCropImageView android:id="@id/home_scroll_preview" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="matrix" app:cropYCenterOffsetPct="0.2" />
+    <View android:layout_gravity="bottom" android:id="@id/title_shadow" android:background="@drawable/background_shadow" android:layout_width="fill_parent" android:layout_height="250.0dip" />
+</FrameLayout>

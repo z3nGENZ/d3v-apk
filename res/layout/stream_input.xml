@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingStart="?android:listPreferredItemPaddingStart" android:paddingEnd="?android:listPreferredItemPaddingEnd">
+        <TextView android:textSize="20.0sp" android:textStyle="bold" android:textColor="?textColor" android:id="@id/text1" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="20.0dip" android:layout_marginBottom="10.0dip" android:text="@string/stream" android:layout_rowWeight="1.0" />
+        <EditText android:id="@id/stream_url" android:layout_width="fill_parent" android:layout_height="wrap_content" android:hint="@string/network_adress_example" android:layout_weight="20.0" android:inputType="textUri" android:autofillHints="no" />
+        <EditText android:id="@id/stream_referer" android:layout_width="fill_parent" android:layout_height="wrap_content" android:hint="@string/referer" android:layout_weight="20.0" android:inputType="textUri" android:autofillHints="no" />
+        <com.google.android.material.switchmaterial.SwitchMaterial android:textSize="16.0sp" android:textColor="?textColor" android:id="@id/hls_switch" android:visibility="invisible" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="10.0dip" android:text="@string/hls_playlist" />
+    </LinearLayout>
+    <LinearLayout android:gravity="end|bottom|center" android:layout_gravity="bottom" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="60.0dip">
+        <com.google.android.material.button.MaterialButton android:layout_gravity="end|center" android:id="@id/apply_btt" android:visibility="visible" android:layout_width="wrap_content" android:text="@string/home_play" style="@style/WhiteButton">
+            <requestFocus />
+        </com.google.android.material.button.MaterialButton>
+        <com.google.android.material.button.MaterialButton android:layout_gravity="end|center" android:id="@id/cancel_btt" android:layout_width="wrap_content" android:text="@string/sort_cancel" style="@style/BlackButton" />
+    </LinearLayout>
+</LinearLayout>

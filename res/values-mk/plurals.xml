@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="downloads_active">
+        <item quantity="other">%d активни преземања</item>
+        <item quantity="one">%d активно преземање</item>
+    </plurals>
+    <plurals name="downloads_queued">
+        <item quantity="other">%d преземања во редицата</item>
+        <item quantity="one">%d преземање во редицата</item>
+    </plurals>
+    <plurals name="exo_controls_fastforward_by_amount_description">
+        <item quantity="other">Премотајте напред %d секунди</item>
+        <item quantity="one">Премотајте напред %d секунда</item>
+    </plurals>
+    <plurals name="exo_controls_rewind_by_amount_description">
+        <item quantity="other">Премотајте %d секунди</item>
+        <item quantity="one">Премотајте %d секунда</item>
+    </plurals>
+    <plurals name="links_hidden">
+        <item quantity="other">%d скриени врски</item>
+        <item quantity="one">%d скриена врска</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">%d нови известувања</item>
+        <item quantity="one">%d ново известување</item>
+    </plurals>
+</resources>
